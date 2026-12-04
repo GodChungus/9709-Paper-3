@@ -1,0 +1,56 @@
+\documentclass[11pt]{scrartcl}
+\usepackage[sexy]{evan}
+\usepackage{answers}
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    urlcolor=teal
+}
+\newenvironment{solution*}
+    {\par\noindent\textit{Solution.}\;}
+    {\par}
+
+\begin{document}
+\title{9709 May/June 2025 Paper 32}
+\author{Prakrit Gajurel}
+\date{\today}
+\maketitle
+
+\epigraph{As two clowns at the mercy of fate, let's fight this out
+fair and square.}
+{Natsuki Subaru}
+
+Hi! These are my solutions to Paper 32 of the May/June 2025 CIE A Level Exams for
+Mathematics(9709). The latex file is also available if you want to view it,
+for some reason.
+
+\newpage
+
+\section{Solution to Problem 1}
+
+\begin{problem*}
+  Solve the equation $\dfrac{e^x + 2e^{-x}}{e^x-3}=4$. Give your answer 
+  correct to 3 decimal places.
+\end{problem*}
+
+\begin{solution*}
+  Of course, we begin by multiplying both sides by $e^x-3$:
+  \[
+  e^x + 2e^{-x} = 4e^x - 12
+  \]
+  Let $u = e^x$, just for simplification purposes. Then, the above equation becomes:
+  \begin{align*}
+    u + \frac 2u = 4u - 12 \\
+    u^2 + 2 = 4u^2 - 12u \\
+    3u^2 - 12u - 2 = 0 \\
+  \end{align*}
+  This gives us the very ugly solution $u = e^x = \dfrac{6 + \sqrt{42}}{3}, \dfrac{6 - \sqrt{42}}{3}.$
+  Note that $6 - \sqrt{42} < 0$ though, so the solution is:
+  \[
+  e^x = \dfrac{6 + \sqrt{42}}{3} \iff x = \ln \left( \dfrac{6 + \sqrt{42}}{3} \right) \approx \boxed{1.426}
+  \]
+\end{solution*}
+
+
+\end{document}
